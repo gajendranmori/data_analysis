@@ -1,0 +1,121 @@
+OrderID,OrderDate,Store,City,Region,Product,Category,Quantity,UnitPrice,CostPrice
+3001,3/20/2024,Ganesha Store,Surat,North,Dining Table,Furniture,4,30000,25000
+3002,1/12/2024,Siddhivinayak Store,Mumbai,West,Wardrobe,Furniture,3,60000,53000
+3003,1/16/2024,Sheetal Store,Mumbai,North,Dining Table,Furniture,3,30000,25000
+3004,2/14/2024,Siddhivinayak Store,Jaipur,West,Microwave,Electronics,4,15000,12000
+3005,3/4/2024,Sheetal Store,Surat,West,Television,Electronics,2,38000,32000
+3006,3/2/2024,Ganesha Store,Delhi,West,Dining Table,Furniture,2,30000,25000
+3007,3/2/2024,Sheetal Store,Ahmedabad,North,Air Conditioner,Electronics,1,52000,46000
+3008,3/25/2024,Sheetal Store,Surat,West,Microwave,Electronics,2,15000,12000
+3009,1/18/2024,Glorious Store,Jaipur,West,Television,Electronics,1,38000,32000
+3010,3/28/2024,Ganesha Store,Jaipur,North,Air Conditioner,Electronics,2,52000,46000
+3011,3/30/2024,Glorious Store,Mumbai,West,Sofa,Furniture,1,55000,48000
+3012,1/25/2024,Glorious Store,Surat,North,Air Conditioner,Electronics,2,52000,46000
+3013,3/30/2024,Shree Ram Store,Ahmedabad,North,Sofa,Furniture,4,55000,48000
+3014,1/2/2024,Siddhivinayak Store,Ahmedabad,North,Refrigerator,Electronics,1,42000,36000
+3015,3/13/2024,Glorious Store,Jaipur,North,Microwave,Electronics,2,15000,12000
+3016,3/19/2024,Shree Ram Store,Surat,West,Bed,Furniture,2,40000,35000
+3017,3/3/2024,Glorious Store,Delhi,West,Air Conditioner,Electronics,1,52000,46000
+3018,1/5/2024,Shree Ram Store,Jaipur,West,Air Conditioner,Electronics,4,52000,46000
+3019,2/12/2024,Shree Ram Store,Surat,North,Wardrobe,Furniture,2,60000,53000
+3020,1/15/2024,Siddhivinayak Store,Mumbai,North,Bed,Furniture,4,40000,35000
+3021,1/25/2024,Ganesha Store,Ahmedabad,West,Bed,Furniture,3,40000,35000
+3022,1/7/2024,Siddhivinayak Store,Jaipur,North,Microwave,Electronics,2,15000,12000
+3023,2/25/2024,Shree Ram Store,Ahmedabad,North,Refrigerator,Electronics,2,42000,36000
+3024,2/16/2024,Sheetal Store,Jaipur,West,Microwave,Electronics,3,15000,12000
+3025,1/31/2024,Shree Ram Store,Surat,North,Television,Electronics,2,38000,32000
+3026,2/29/2024,Siddhivinayak Store,Jaipur,North,Refrigerator,Electronics,2,42000,36000
+3027,2/28/2024,Sheetal Store,Mumbai,West,Bed,Furniture,1,40000,35000
+3028,3/30/2024,Ganesha Store,Delhi,West,Air Conditioner,Electronics,4,52000,46000
+3029,2/5/2024,Siddhivinayak Store,Mumbai,North,Television,Electronics,2,38000,32000
+3030,2/1/2024,Sheetal Store,Ahmedabad,West,Television,Electronics,2,38000,32000
+3031,3/30/2024,Shree Ram Store,Mumbai,West,Air Conditioner,Electronics,4,52000,46000
+3032,3/27/2024,Ganesha Store,Mumbai,West,Dining Table,Furniture,3,30000,25000
+3033,2/8/2024,Glorious Store,Jaipur,West,Dining Table,Furniture,2,30000,25000
+3034,2/7/2024,Siddhivinayak Store,Ahmedabad,North,Refrigerator,Electronics,3,42000,36000
+3035,1/4/2024,Glorious Store,Jaipur,West,Air Conditioner,Electronics,4,52000,46000
+3036,3/1/2024,Sheetal Store,Jaipur,West,Air Conditioner,Electronics,3,52000,46000
+3037,1/5/2024,Shree Ram Store,Mumbai,North,Microwave,Electronics,2,15000,12000
+3038,1/30/2024,Ganesha Store,Surat,West,Sofa,Furniture,2,55000,48000
+3039,1/13/2024,Shree Ram Store,Jaipur,North,Wardrobe,Furniture,3,60000,53000
+3040,1/7/2024,Sheetal Store,Mumbai,West,Microwave,Electronics,1,15000,12000
+3041,2/4/2024,Glorious Store,Delhi,West,Microwave,Electronics,3,15000,12000
+3042,1/25/2024,Ganesha Store,Surat,West,Bed,Furniture,3,40000,35000
+3043,1/25/2024,Glorious Store,Ahmedabad,North,Wardrobe,Furniture,3,60000,53000
+3044,2/19/2024,Shree Ram Store,Jaipur,North,Refrigerator,Electronics,3,42000,36000
+3045,3/26/2024,Shree Ram Store,Jaipur,North,Refrigerator,Electronics,1,42000,36000
+3046,3/11/2024,Glorious Store,Delhi,West,Television,Electronics,1,38000,32000
+3047,3/1/2024,Siddhivinayak Store,Mumbai,West,Refrigerator,Electronics,4,42000,36000
+3048,3/10/2024,Sheetal Store,Delhi,North,Microwave,Electronics,1,15000,12000
+3049,1/23/2024,Shree Ram Store,Delhi,North,Sofa,Furniture,4,55000,48000
+3050,1/11/2024,Siddhivinayak Store,Ahmedabad,North,Wardrobe,Furniture,1,60000,53000
+3051,1/17/2024,Siddhivinayak Store,Mumbai,North,Wardrobe,Furniture,2,60000,53000
+3052,3/16/2024,Ganesha Store,Delhi,West,Wardrobe,Furniture,2,60000,53000
+3053,3/20/2024,Shree Ram Store,Mumbai,West,Microwave,Electronics,3,15000,12000
+3054,1/27/2024,Siddhivinayak Store,Surat,West,Microwave,Electronics,1,15000,12000
+3055,3/5/2024,Ganesha Store,Delhi,North,Microwave,Electronics,1,15000,12000
+3056,1/13/2024,Ganesha Store,Surat,West,Wardrobe,Furniture,2,60000,53000
+3057,3/9/2024,Ganesha Store,Jaipur,North,Dining Table,Furniture,3,30000,25000
+3058,2/15/2024,Siddhivinayak Store,Jaipur,West,Air Conditioner,Electronics,2,52000,46000
+3059,3/9/2024,Sheetal Store,Delhi,North,Refrigerator,Electronics,1,42000,36000
+3060,3/19/2024,Ganesha Store,Mumbai,West,Air Conditioner,Electronics,2,52000,46000
+3061,3/15/2024,Siddhivinayak Store,Ahmedabad,West,Bed,Furniture,3,40000,35000
+3062,3/17/2024,Shree Ram Store,Ahmedabad,West,Microwave,Electronics,2,15000,12000
+3063,2/13/2024,Glorious Store,Surat,North,Air Conditioner,Electronics,3,52000,46000
+3064,2/19/2024,Shree Ram Store,Delhi,West,Microwave,Electronics,3,15000,12000
+3065,2/11/2024,Siddhivinayak Store,Surat,West,Dining Table,Furniture,3,30000,25000
+3066,2/7/2024,Shree Ram Store,Ahmedabad,North,Microwave,Electronics,1,15000,12000
+3067,2/28/2024,Ganesha Store,Surat,North,Refrigerator,Electronics,3,42000,36000
+3068,3/29/2024,Sheetal Store,Mumbai,North,Bed,Furniture,4,40000,35000
+3069,1/16/2024,Shree Ram Store,Surat,West,Air Conditioner,Electronics,1,52000,46000
+3070,1/19/2024,Siddhivinayak Store,Jaipur,West,Microwave,Electronics,3,15000,12000
+3071,2/2/2024,Shree Ram Store,Mumbai,West,Sofa,Furniture,2,55000,48000
+3072,1/7/2024,Sheetal Store,Ahmedabad,North,Microwave,Electronics,4,15000,12000
+3073,2/5/2024,Shree Ram Store,Surat,West,Television,Electronics,1,38000,32000
+3074,3/6/2024,Shree Ram Store,Ahmedabad,North,Television,Electronics,3,38000,32000
+3075,1/10/2024,Glorious Store,Mumbai,North,Television,Electronics,2,38000,32000
+3076,3/14/2024,Ganesha Store,Delhi,West,Refrigerator,Electronics,2,42000,36000
+3077,3/13/2024,Sheetal Store,Ahmedabad,West,Sofa,Furniture,3,55000,48000
+3078,2/13/2024,Siddhivinayak Store,Jaipur,North,Television,Electronics,2,38000,32000
+3079,3/1/2024,Sheetal Store,Ahmedabad,West,Bed,Furniture,4,40000,35000
+3080,1/12/2024,Sheetal Store,Surat,West,Television,Electronics,3,38000,32000
+3081,3/29/2024,Glorious Store,Jaipur,North,Air Conditioner,Electronics,3,52000,46000
+3082,1/19/2024,Ganesha Store,Surat,North,Sofa,Furniture,2,55000,48000
+3083,2/25/2024,Ganesha Store,Surat,West,Wardrobe,Furniture,3,60000,53000
+3084,2/1/2024,Glorious Store,Mumbai,West,Air Conditioner,Electronics,2,52000,46000
+3085,1/27/2024,Sheetal Store,Ahmedabad,North,Dining Table,Furniture,2,30000,25000
+3086,2/1/2024,Siddhivinayak Store,Surat,West,Sofa,Furniture,1,55000,48000
+3087,3/27/2024,Siddhivinayak Store,Delhi,West,Microwave,Electronics,4,15000,12000
+3088,2/29/2024,Ganesha Store,Mumbai,West,Dining Table,Furniture,3,30000,25000
+3089,1/27/2024,Shree Ram Store,Surat,North,Bed,Furniture,4,40000,35000
+3090,3/8/2024,Siddhivinayak Store,Delhi,West,Television,Electronics,4,38000,32000
+3091,2/12/2024,Ganesha Store,Jaipur,North,Sofa,Furniture,4,55000,48000
+3092,3/21/2024,Glorious Store,Jaipur,North,Wardrobe,Furniture,1,60000,53000
+3093,3/4/2024,Glorious Store,Jaipur,North,Microwave,Electronics,4,15000,12000
+3094,1/23/2024,Sheetal Store,Mumbai,West,Microwave,Electronics,4,15000,12000
+3095,1/14/2024,Shree Ram Store,Jaipur,North,Refrigerator,Electronics,3,42000,36000
+3096,1/22/2024,Siddhivinayak Store,Delhi,North,Sofa,Furniture,3,55000,48000
+3097,1/2/2024,Shree Ram Store,Surat,North,Microwave,Electronics,1,15000,12000
+3098,3/24/2024,Glorious Store,Jaipur,North,Bed,Furniture,4,40000,35000
+3099,3/1/2024,Siddhivinayak Store,Mumbai,West,Television,Electronics,4,38000,32000
+3100,2/17/2024,Shree Ram Store,Surat,West,Television,Electronics,3,38000,32000
+3101,1/29/2024,Siddhivinayak Store,Surat,North,Wardrobe,Furniture,1,60000,53000
+3102,3/25/2024,Shree Ram Store,Ahmedabad,North,Refrigerator,Electronics,4,42000,36000
+3103,1/18/2024,Siddhivinayak Store,Jaipur,North,Bed,Furniture,2,40000,35000
+3104,1/20/2024,Shree Ram Store,Jaipur,West,Microwave,Electronics,3,15000,12000
+3105,2/23/2024,Sheetal Store,Ahmedabad,North,Television,Electronics,2,38000,32000
+3106,2/2/2024,Sheetal Store,Jaipur,West,Bed,Furniture,2,40000,35000
+3107,2/27/2024,Sheetal Store,Surat,North,Refrigerator,Electronics,4,42000,36000
+3108,3/3/2024,Glorious Store,Ahmedabad,West,Television,Electronics,2,38000,32000
+3109,3/26/2024,Shree Ram Store,Mumbai,West,Television,Electronics,4,38000,32000
+3110,2/24/2024,Glorious Store,Jaipur,North,Sofa,Furniture,1,55000,48000
+3111,3/30/2024,Shree Ram Store,Delhi,West,Wardrobe,Furniture,1,60000,53000
+3112,3/23/2024,Glorious Store,Mumbai,West,Microwave,Electronics,1,15000,12000
+3113,3/18/2024,Ganesha Store,Ahmedabad,North,Refrigerator,Electronics,4,42000,36000
+3114,2/14/2024,Ganesha Store,Surat,West,Wardrobe,Furniture,2,60000,53000
+3115,3/6/2024,Siddhivinayak Store,Surat,North,Air Conditioner,Electronics,3,52000,46000
+3116,1/7/2024,Glorious Store,Ahmedabad,North,Dining Table,Furniture,4,30000,25000
+3117,1/24/2024,Shree Ram Store,Mumbai,North,Dining Table,Furniture,4,30000,25000
+3118,1/24/2024,Ganesha Store,Delhi,West,Television,Electronics,2,38000,32000
+3119,1/30/2024,Sheetal Store,Delhi,West,Wardrobe,Furniture,2,60000,53000
+3120,1/7/2024,Ganesha Store,Ahmedabad,West,Bed,Furniture,1,40000,35000
